@@ -1,5 +1,9 @@
 # adv360 notes for Void Linux
 
+<#!--
+  vim: filetype=markdown
+-->
+
 Testing my Advantage360 Professional on Linux, I have had mixed results with many keys. `evtest` has been able to detect many of these while X11 cannot. I don't particularly understand why.
 
 ## [Consumer Controls](https://zmk.dev/docs/keymaps/list-of-keycodes#consumer-controls)
